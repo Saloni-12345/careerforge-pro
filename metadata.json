@@ -1,0 +1,6 @@
+{
+  "name": "CareerForge Pro",
+  "description": "ATS-Proof Resume Generator & Job Matcher. Upload a resume, paste a JD, and get AI-powered optimizations to boost ATS scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
